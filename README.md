@@ -36,7 +36,7 @@ Answer is returned with provision-level citations to the legal texts
 
 Barrister consists of three layers: a **frontend** for chat, a **backend API** for request handling, and a **RAG pipeline** for retrieving legal passages and generating answers. The pipeline has two stages: offline document indexing and online retrieval and generation.
 
-![Barrister system architecture](./assets/Barrister%20Architecture.png)
+![Barrister system architecture](./assets/barrister%20architecture.svg)
 
 
 ### Frontend
@@ -101,7 +101,7 @@ The per-sample judge results are saved in [`evaluation/data/evaluation_results.j
 ```text
 Barrister/
 ├── assets/
-│   └── Barrister Architecture.png  # System architecture diagram
+│   └── barrister architecture.svg  # System architecture diagram
 ├── backend/
 │   └── app/
 │       ├── main.py                 # FastAPI application and chat endpoint
