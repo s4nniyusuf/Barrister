@@ -99,7 +99,7 @@ async def chat(request: ChatRequest) -> ChatResponse:
     history = [
         {"role": message.role, "content": message.content.strip()}
         for message in request.history
-        if message.content.strip()
+        if message
     ]
 
     try:
